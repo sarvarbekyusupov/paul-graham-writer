@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paul Graham Writer"
+  short_description: "Turn rough notes into clear essays and Telegram posts"
+  default_prompt: "Use $paul-graham-writer to turn my notes into a plainspoken essay that explores one surprising idea in my own voice."
